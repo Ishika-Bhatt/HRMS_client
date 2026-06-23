@@ -12,16 +12,12 @@ import Performance from './Components/Admin/Pages/Performance';
 import LeaveRequest from './Components/Admin/Pages/LeaveRequest';
 import Reports from './Components/Admin/Pages/Reports';
 
-
-
-
 const App = () => {
   return (
     <div>
       <Routes>
         <Route path="/" element={<Login />}></Route>
         <Route path="/SignUp" element={<SignUp />}></Route>
-
         <Route path="/admin" element={<Panel />}>
           <Route index element={<Dashboard />} />
           <Route path="dashboard" element={<Dashboard />} />
